@@ -16,9 +16,6 @@ Después por cuestión de tiempo se decidió solo hacer 3 características avanz
 
 1. Frontend con enrutamiento para todo el frontend común, esto se hizo en etapas tempranas del proyecto para que cada pareja pudiera ir trabajando en su carpeta y su rama.
 2. Documentar la api con swagger.
-
-Después se decidió agregar una funcionalidad extra porque no estábamos seguros si el enrutamiento en el frontend común sería tomado en cuenta, así que decidimos hacer:
-
 3. Carga de archivos en la nube (almacenamiento externo) de Amazon S3 en un bucket.
 
 ## Análisis de los esfuerzos (en horas) dedicadas por cada uno.
